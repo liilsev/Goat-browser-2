@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/goat-browser-logo.svg" width="132" alt="Goat Browser logo">
+<img src="assets/goat-browser-logo.jpg" width="132" alt="Goat Browser logo">
 
 # Goat Browser
 
